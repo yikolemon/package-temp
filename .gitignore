@@ -1,0 +1,8 @@
+dist/
+node_modules/
+screenshots/
+test-results/
+vite-*.log
+src-tauri/target/
+src-tauri/application.yaml
+参数.yaml
